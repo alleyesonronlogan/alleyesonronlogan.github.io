@@ -1,0 +1,411 @@
+[
+  {
+    "id": "header",
+    "section": "Header",
+    "text": "Description: Ron Logan Search Warrant Date: March 17, 2017 Nikkole Roberston swears or affirms that she believes and has good cause to believe evidence of a homicide is located in the residence of Ronald Logan located at [5858 W 300 N], Delphi, Indiana, situated in the county of Carroll, in said state, which is described as a white two-story single-family dwelling, situated in the county of Carroll, in said State, including the detached garage, outbuildings, or a white Ford F250, VIN [1FTNX21L54EB25946], states as follows: I, Nikkole Robertson am a Special Agent with the Federal Bureau of Investigation and have been employed as such for 12 years. Prior to her employment as an FBI agent, Nikkole Robertson was employed as a Sauk Village, Illinois police officer for approximately six years. Nikkole Robertson is assigned to the Merrillville Resident Agency and currently participates in the investigation of all violent crimes.",
+    "tier": "1A",
+    "annotation": {
+      "title": "Two-Story House, Outbuildings & White Ford F-250",
+      "detail": "Describes 5858 W 300 N as a 'white two-story single-family dwelling, including the detached garage, outbuildings, or a white Ford F250, VIN 1FTNX21L54EB25946' (2004 F-250 SuperCab 4WD). While Logan's main house was searched on March 6 for firearms, the detached garage, barn, chicken coop, and pickup truck went unsearched until this warrant on Day 32.",
+      "tone": "amber"
+    }
+  },
+  {
+    "id": "bg-1",
+    "section": "Background",
+    "num": 1,
+    "text": "On February 13, 2017 at approximately 1:00 pm, juvenile victims hereafter referred to as LG and AW were taken to the Monon High Bridge Trail located in Delphi, Indiana. LG and AW were walking the trail in the area of County Road 300 N and 575 W, near Latitude N 40 35' 21.4\" (40.58927777777778) Longitude E 86 38' 23.3\" (-86.63980555555557) at approximately 2:13 pm which was the time of last contact with LG and AW by cellular device. The victims were to be picked up by a family member at 3:00 pm, and the victims never met with the family member. Approximately 5:30 pm was the last successful \"PING\" of the cellular phone by AT&T. The victims LG and AW were located deceased on February 14, 2017 at approximately 12:17 pm at the above listed Latitude and Longitude having been the victims of Murder in accordance with Indiana Code 35-42-1-1.",
+    "tier": "1A",
+    "annotation": {
+      "title": "Sworn FBI Crime-Scene GPS Verified by USGS 1m LiDAR",
+      "detail": "Coordinates (40.589278, -86.639806) land at 555.36 ft NAVD88 in a -0.27 ft depression 517.5 ft from the SE bridge and only +7.3 ft above Deer Creek water (+9.8 ft from the creek bed), contradicting the prosecution's assumption that crossing Deer Creek equaled Apple Health's two flights.",
+      "tone": "blue"
+    }
+  },
+  {
+    "id": "bg-2",
+    "section": "Background",
+    "num": 2,
+    "text": "A suspect has been developed of a White Male wearing a blue jacket, with a heavy physical build, wearing a cap and blue jeans. The development of this suspect was made by a 43 second video taken on LG's phone, where the suspect follows the victims as they are walking on the Monon High Bridge Trail. Near the end of the video, the suspect speaks to the victims, saying \"down the hill.\" It sounds as though he is directing the victims to leave the trail they were on and enter the wooded area below. No person has come forward and identified himself as the person who met the victims and made the statement in LG's video, therefore it is believed that person in LG's video participated in the killings. Images of the suspect have been broadcast on the news media since February 15, 2017 as a person of interest.",
+    "tier": "1A"
+  },
+  {
+    "id": "bg-3",
+    "section": "Background",
+    "num": 3,
+    "text": "LG and AW are presumed to have made contact with the unknown male at approximately 2:13 pm, based upon analysis of LG's cell phone, which recorded the video.",
+    "tier": "1A"
+  },
+  {
+    "id": "bg-4",
+    "section": "Background",
+    "num": 4,
+    "text": "On February 14, 2017 at approximately 12:17 pm, Victims LG and AW were found dead with wounds caused by a [sharp] weapon, on the property owned by RONALD LOGAN. A large amount of blood was lost by the victims at the crime scene. Because of the nature of the victim's wounds it is nearly certain the perpetrator of the crime would have gotten blood on his person/clothing. The location of the crime scene is approximately 1400 feet from LOGAN's residence.",
+    "tier": "1A",
+    "annotation": {
+      "title": "Exact 1,340 ft Distance Confirmed by Census/LiDAR",
+      "detail": "Straight-line distance from FBI Ground Zero to 5858 W 300 N is 1,340.3 ft (+85.4 ft vertical gain), independently confirming SA Robertson's sworn ~1,400 ft measurement.",
+      "tone": "blue"
+    }
+  },
+  {
+    "id": "bg-5",
+    "section": "Background",
+    "num": 5,
+    "text": "LOGAN is a 77 year old male. LOGAN's physical build is consistent with that of the male suspect videoed by LG on the Monon High Bridge Trail. LOGAN owns farmland and cares for large farm animals. LOGAN appears to be in good physical condition. LOGAN has been interviewed several times. His voice is not inconsistent with that of the person in the video. It was also discovered that the of one of the victim's [underwear] was missing from the crime scene while the rest of their clothing was recovered. It also appeared the girls bodies were moved and staged. Based upon my training and experience it is common for perpetrators of this type of crime to take a \"souvenir\" or, in some fashion, memorialize the crime scene, whether by photos or electronic or digital methods that are then downloaded onto computers, storage devices, tablets, phones, iPad devices or other electronic devices that store digital data for later viewing, scanning, or copying.",
+    "tier": "1A",
+    "annotation": {
+      "title": "Moved & Staged Bodies \u2014 Confirmed Under Oath in 2024",
+      "detail": "SA Robertson reaffirmed in her April 17, 2024 deposition (Vol. 6, pp. 127\u2013128) that crime-scene photos led her to conclude the bodies were placed/staged, and confirmed agents searched Logan's residence for 'rune-related or Nordic' books.",
+      "tone": "amber"
+    }
+  },
+  {
+    "id": "bg-7",
+    "section": "Background",
+    "num": 7,
+    "text": "LG and AW had no visible signs of a struggle or fight.",
+    "tier": "1A"
+  },
+  {
+    "id": "bg-8",
+    "section": "Background",
+    "num": 8,
+    "text": "During the processing of the crime scene investigators located unknown fibers and unidentified hairs which may later be used for comparison of similar fibers or hairs.",
+    "tier": "1A"
+  },
+  {
+    "id": "bg-9",
+    "section": "Background",
+    "num": 9,
+    "text": "LOGAN owns numerous weapons including handguns and knives that were observed by LEOs during the execution of a search warrant that took place at his home on March 6, 2017. LOGAN's home was searched as a result of a probation violation. The search was limited to the discovery of firearms and included only his main residence.",
+    "tier": "1A",
+    "annotation": {
+      "title": "Day 21 Probation Search Skipped Outbuildings & Ignored Active Day-1 Waiver",
+      "detail": "Carroll Superior Court docket 08D01-1402-FD-000016 (10/08/2014) shows Logan was already under an active court-ordered 4th Amendment search waiver on Feb. 14. Police waited 21 days for a main-residence-only firearms search and 32 days for a full homicide search.",
+      "tone": "crimson",
+      "linkHash": "#/documents?tab=dockets",
+      "linkLabel": "Read FD-16 4th Amendment waiver"
+    }
+  },
+  {
+    "id": "bg-10",
+    "section": "Background",
+    "num": 10,
+    "text": "On February 14, 2017 at approximately 9:20 am, LOGAN contacted his cousin, [LOGAN's cousin]. LOGAN asked [LOGAN's cousin] to tell the police that [LOGAN's cousin] came to LOGAN's home between 2:00 pm and 2:30 pm on February 13, 2017 to pick LOGAN up. LOGAN further told [LOGAN's cousin] to say that [LOGAN's cousin] drove LOGAN to an aquarium store in Lafayette, Indiana. LOGAN told [LOGAN's cousin] to say they returned home to LOGAN's house between 5:00 pm and 5:30 pm.",
+    "tier": "1A",
+    "annotation": {
+      "title": "9:20 AM Call to Dave Nulf Preceded Even the Sheriff's 9:30\u201310:00 AM Call",
+      "detail": "The Feb. 14 roadside video identifies Logan's cousin as Dave Nulf (00:19:23), sitting in Nulf's car at 2:47 p.m., and shows Logan estimated Carroll County's permission call at 9:30\u201310:00 a.m. (00:05:18), 10 to 40 minutes after Logan had already called Nulf at 9:20 a.m.",
+      "tone": "crimson",
+      "linkHash": "#/documents?tab=roadside&q=9:30",
+      "linkLabel": "Verify 9:30\u201310:00 AM admission"
+    }
+  },
+  {
+    "id": "bg-11",
+    "section": "Background",
+    "num": 11,
+    "text": "On February 14, 2017, while requesting consent to search LOGAN's property, a law enforcement officer advised LOGAN that LEOs would not search his home unless evidence led LEOs to LOGAN's house. In that meeting, LOGAN told the LEO that he did not think evidence would lead them to that but said, \"I don't know\".",
+    "tier": "1A",
+    "annotation": {
+      "title": "Verbatim Source on Feb. 14 Tape (Context Check)",
+      "detail": "Timestamp 00:04:28\u201342 of the Feb. 14 roadside tape is the source of this paragraph. In full context, Logan's phrasing is milder than paragraph 11 suggests: 'There's no evidence to lead them there, but I don't know that you might not [think there is]... I watched too many TV shows.' The sharper contradictions appear later on the same tape.",
+      "tone": "emerald",
+      "linkHash": "#/documents?tab=roadside&q=TV%20shows",
+      "linkLabel": "Read verbatim 00:04:28 exchange"
+    }
+  },
+  {
+    "id": "bg-12",
+    "section": "Background",
+    "num": 12,
+    "text": "A receipt from Aquarium World in Lafayette dated February 13, 2017 with a checkout time of 5:21 pm, was found in LOGAN's home on March 6, 2017 during a probation violation search. LOGAN resides approximately 22 miles from the store. It would take approximately 30 minutes to get to the store from LOGAN's home.",
+    "tier": "1A",
+    "annotation": {
+      "title": "5:21 PM Receipt Proves Logan Lied on the Feb. 14 Roadside Tape",
+      "detail": "At 00:11:06 on Feb. 14, Logan told police he 'spent the whole afternoon messing with the fish,' which conflicts with his 5:21 p.m. Aquarium World checkout receipt (22 miles away). Ten minutes later (00:21:17), he reversed himself: 'I wasn't home yesterday either.' The affidavit cites no store CCTV showing which vehicle went to Lafayette.",
+      "tone": "crimson",
+      "linkHash": "#/documents?tab=roadside&q=whole%20afternoon",
+      "linkLabel": "Compare 00:11 vs. 00:21 contradiction"
+    }
+  },
+  {
+    "id": "bg-13",
+    "section": "Background",
+    "num": 13,
+    "text": "On March 6, 2017, during an interview with an LEO, LOGAN said he was picked up by [LOGAN's cousin] around 3:00 pm and taken straight to the aquarium store in Lafayette. In the March 6, 2017 interview, LOGAN said after he was done at the aquarium store, he was driven straight home. These statements are found to be factually false and intentionally designed to deceive LEOs.",
+    "tier": "1A"
+  },
+  {
+    "id": "bg-14",
+    "section": "Background",
+    "num": 14,
+    "text": "On March 7 2017, [LOGAN's cousin] was interviewed by LEO. [LOGAN's cousin] tells LEO that he was with LOGAN on Monday, February 13, 2017. And that [LOGAN's cousin] drove LOGAN to the aquarium store in Lafayette. On March 9 2017, [LOGAN's cousin] was interviewed by another LEO regarding the trip to the aquarium. [LOGAN's cousin] tells LEO that he had lied when he was interviewed by LEO on March 7, 2017 at LOGAN's request. [LOGAN's cousin] explained that LOGAN had never asked [LOGAN's cousin] to lie for him in the past. [LOGAN's cousin] knows that LOGAN has driven his vehicle while on probation and is prohibited from doing so. [LOGAN's cousin] also said that LOGAN did not ask him to live for LOGAN when LOGAN drove to the transfer station earlier in the day.",
+    "tier": "1A"
+  },
+  {
+    "id": "bg-15",
+    "section": "Background",
+    "num": 15,
+    "text": "On March 12, 2017, [LOGAN's cousin] explained in an interview to an LEO that LOGAN called him on the morning of February 14, 2017 and asked him to provide the alibi for LOGAN's drive to the aquarium in Lafayette. This phone call was made prior to LEOs discovery of LG and AW deceased bodies. Based on investigators' experience, it is reasonable to believe that the creation of an alibi prior to the discovery of a crime indicates culpability or knowledge of the crime.",
+    "tier": "1A"
+  },
+  {
+    "id": "bg-16",
+    "section": "Background",
+    "num": 16,
+    "text": "[LOGAN's cousin] said he thought the photograph of the male that was released by the media of the man on the bridge looked like LOGAN.",
+    "tier": "1A"
+  },
+  {
+    "id": "bg-17",
+    "section": "Background",
+    "num": 17,
+    "text": "LEOs learned that LOGAN had driven on February 13, 2017 to the transfer station in Delphi Indiana to drop off trash. Video from the transfer station shows LOGAN driving his white Ford pickup truck between 11:27 am and 11:32 am. The video from the transfer station appears to be off by 26 minutes, putting LOGAN at the transfer station from approximately 11:53 am and 11:58 am.",
+    "tier": "1A",
+    "annotation": {
+      "title": "Omitted Illegal Dump Trip From Both Feb. 14 Tape & Fake-Alibi Request",
+      "detail": "Logan did not mention this 11:53\u201311:58 a.m. transfer-station drive on Feb. 14 and never asked Dave Nulf to cover it, asking Nulf for an alibi only for 2:00\u20135:30 p.m.",
+      "tone": "crimson"
+    }
+  },
+  {
+    "id": "bg-18",
+    "section": "Background",
+    "num": 18,
+    "text": "LOGAN did not ask [LOGAN's cousin] to provide an alibi for his drive to the transfer station on February 13, 2017. LOGAN only asked [LOGAN's cousin] to provide an alibi for a trip that would have occurred at the time of the apparent abduction of LG and AW.",
+    "tier": "1A"
+  },
+  {
+    "id": "bg-19",
+    "section": "Background",
+    "num": 19,
+    "text": "On March 8, 201, [LOGAN's girlfriend] was interviewed by LEOs. [LOGAN's girlfriend] met LOGAN about seven or eight years ago. [LOGAN's girlfriend] was in a personal relationship with LOGAN for a couple of months and would stay with him in his home on the weekend. [LOGAN's girlfriend] left LOGAN after he became physically abusive. During her interview, [LOGAN's girlfriend] explained that LOGAN continued to stalk and harass [LOGAN's girlfriend] after their breakup. During the relationship, LOGAN had dragged [LOGAN's girlfriend] out of her car by her hair. [LOGAN's girlfriend] still fears LOGAN. [LOGAN's girlfriend] has not had contact with LOGAN in approximately two years. [LOGAN's girlfriend] told interviewers that LOGAN had told her in the past that he could kill her and no one would find her body.",
+    "tier": "1A"
+  },
+  {
+    "id": "bg-20",
+    "section": "Background",
+    "num": 20,
+    "text": "During her March 8, 2017 interview, [LOGAN's girlfriend] said that she knew LOGAN carried a gun everywhere he went. [LOGAN's girlfriend] knew that LOGAN would carry a gun in a fanny pack. [LOGAN's girlfriend] described LOGAN's fanny pack as one made out of a nicer material.",
+    "tier": "1A",
+    "annotation": {
+      "title": "ISP Sgt. Slocum's Feb. 25 'Brown Fanny Pack' Description",
+      "detail": "On Feb. 25, 2017, 11 days before this ex-girlfriend interview, ISP Sgt. Tony Slocum told Crime Watch Daily investigators believed the bridge suspect wore a 'brown fanny pack around his waist.' That detail was omitted from later posters.",
+      "tone": "amber"
+    }
+  },
+  {
+    "id": "bg-21",
+    "section": "Background",
+    "num": 21,
+    "text": "During her March 8, 2017 interview, [LOGAN's girlfriend] told LEOs when she first saw the photograph of the man on the bridge, she thought the police were looking for LOGAN because she thought the photograph was LOGAN. [LOGAN's girlfriend] did not initially realize that the photograph was that of the suspect.",
+    "tier": "1A"
+  },
+  {
+    "id": "bg-22",
+    "section": "Background",
+    "num": 22,
+    "text": "A call placed using LOGAN's cell phone produced cell tower data. This shows LOGAN's cell phone appears to be in or around his property on February 13, 2017 at 2:09 pm, although his exact location cannot be confirmed. The tower data shows that LOGAN's cellphone was in the Delphi area in the area of the Monon High Bridge Trail.",
+    "tier": "1A",
+    "annotation": {
+      "title": "2:09 PM Outgoing Call \u2014 4 Min 51 Sec Before Bridge Guy Video",
+      "detail": "An outgoing call 4 minutes and 51 seconds before L.G.'s 2:13:51 p.m. video is difficult to reconcile with a lone assailant already positioning on a 63-ft bridge unless he was coordinating with another person. Whom Logan called on 765-490-xxxx at 2:09 p.m. has never been disclosed.",
+      "tone": "crimson"
+    }
+  },
+  {
+    "id": "bg-23",
+    "section": "Background",
+    "num": 23,
+    "text": "An analysis of LOGAN's cell phone data revealed a text message sent from his phone at 7:56 pm on February 13, 2017. The initial exam of this analysis indicates LOGAN's phone was likely outside of his residence and in the proximity of where LG and AWS bodies were located.",
+    "tier": "1A",
+    "annotation": {
+      "title": "7:56 PM & 10:16 PM Proximity Pings vs. 'Girl's Voice' & 10:32 PM knowledgeC",
+      "detail": "Initial FBI cell analysis placed Logan's phone outside near the bodies at 7:56 p.m. and 10:16 p.m., overlapping his Feb. 14 account ('after 8:30 / 9\u201310 p.m.... I heard a girl's voice... And I did go to the barn') and ending 16 minutes before L.G.'s iPhone knowledgeC aux-jack event stopped at 10:32:26 p.m. In his Aug. 2023 deposition, Lt. Jerry Holeman testified that rural tower sectors were too wide to separate the discovery site from Logan's yard or barn.",
+      "tone": "crimson",
+      "linkHash": "#/timelines",
+      "linkLabel": "Inspect evening overlap on 48h timeline"
+    }
+  },
+  {
+    "id": "bg-24",
+    "section": "Background",
+    "num": 24,
+    "text": "An analysis of LOGAN's cell phone data revealed a text message received by his phone at 10:16 pm on February 13, 2017. The initial exam of this analysis indicates LOGAN's phone was likely outside of his residence and in the proximity of where LG and AW bodies were located.",
+    "tier": "1A"
+  },
+  {
+    "id": "bg-25",
+    "section": "Background",
+    "num": 25,
+    "text": "LOGAN met with LEOs on or about February 17, 2017. While they were on his property, LOGAN was physically able to get up and down the hill from his home to the crime scene.",
+    "tier": "1A"
+  },
+  {
+    "id": "bg-26",
+    "section": "Background",
+    "num": 26,
+    "text": "On March 14 2017 LOGAN's former housemate [C.D.] was interviewed. [C.D.] resided with LOGAN from about September 2016 through December of 2016. [C.D.] was in a sexual relationship with LOGAN on off for approximately three years. During the interview with LEOs, [C.D.] said when she first learned that AW and LG were missing and then found dead near LOGAN's home, her initial thought was that LOGAN was involved. [C.D.] said in her interview that she feared LOGAN and even previously told her baby's father if she ever ended up dead, \"LOGAN did it.\"",
+    "tier": "1A",
+    "annotation": {
+      "title": "Transcription Note: March 14 Housemate Is AW, Not Connie Dillman (CD)",
+      "detail": "Community transcriptions of the redacted affidavit inserted bracketed '[C.D.]' into \u00b6\u00b6 26\u201327. Carroll County court-file chronology records identify the March 14, 2017 former housemate as adult ex-partner AW (distinct from victim Abigail Williams); ex-girlfriend Connie Dillman (CD) was interviewed by ISP/FBI 11 days earlier on March 3, 2017.",
+      "tone": "amber",
+      "linkHash": "#/timelines",
+      "linkLabel": "Verify Mar. 3 & Mar. 14 entries on timeline \u2192"
+    }
+  },
+  {
+    "id": "bg-27",
+    "section": "Background",
+    "num": 27,
+    "text": "On March 14, 2017, [C.D.] explained in her interview that LOGAN had been violent with her in the past. [C.D.] explained that on July 4, 2016, while at LOGAN's home, LOGAN punched her in the face knocking her down. [C.D.] explained that she was drinking but LOGAN was completely sober during the incident. [C.D.] also explained that LOGAN was angry because she disrespected LOGAN and LOGAN's home.",
+    "tier": "1A"
+  },
+  {
+    "id": "bg-28",
+    "section": "Background",
+    "num": 28,
+    "text": "On February 13, 2017, LG's family began searching the area of the trail where LG and AW were initially dropped off. Beginning shortly after 3:00 pm, LG's family and other community members joined the search. Shortly thereafter, Carroll County Sheriff's Office was notified at approximately 5:30 pm that LG and AW were missing. Once the search for LG and AW began, no one reported seeing any person matching the description of the man on the bridge.",
+    "tier": "1A"
+  },
+  {
+    "id": "bg-29",
+    "section": "Background",
+    "num": 29,
+    "text": "The FBI has established a database for the collection and organization of tips provided by the public in this case. A search of the database has revealed 15 tips in which citizens both known and anonymous attributed the crime to LOGAN for various reasons.",
+    "tier": "1A"
+  },
+  {
+    "id": "bg-30",
+    "section": "Background",
+    "num": 30,
+    "text": "Based on the above aforementioned facts, LOGAN was in the area at the time the crime occurred and that he provided false information about his activities during the crime to law enforcement and has a prior propensity for violence. Employed others to assist in deceiving law enforcement and plotted an alibi for a crime that had not yet been discovered.",
+    "tier": "1A"
+  },
+  {
+    "id": "sz-1",
+    "section": "Seizure",
+    "num": 1,
+    "text": "Based on the aforementioned facts, I believe there is probable cause to believe that Ronald Logan has committed the crime of murder and evidence of that could be found on Ronald Logan's property.",
+    "tier": "1A"
+  },
+  {
+    "id": "sz-2",
+    "section": "Seizure",
+    "num": 2,
+    "text": "The affiant requests a warrant to search Ronald Logan's entire property described as a white two story single family dwelling, including his detached garage, outbuildings and vehicle: a white Ford F 250, Bearing VIN number [1FTNX21L54EB25946] for evidence related to the murders of LG and AW for the following property.",
+    "tier": "1A"
+  },
+  {
+    "id": "sz-3",
+    "section": "Seizure",
+    "num": 3,
+    "text": "Any and all evidence pertaining to a murder, including clothing, forensic evidence, blood seen and unseen hair, bodily fluids seen and unseen, fibers, weapons, including guns and cutting instruments, electronic devices used to produce the cellular signals detected by law enforcement in the area of the crime scene.",
+    "tier": "1A"
+  },
+  {
+    "id": "sz-4",
+    "section": "Seizure",
+    "num": 4,
+    "text": "Computers and computer equipment, digital storage devices, tapes, cassettes, cartridges, streaming tape, commercial software and hardware, computer disks, flash drives, disk drives, monitors computer printers, modems tape drives this application programs data discs system disk operating systems, magnetic media floppy disks, computer software, hardware and software operating manuals, tape systems and hard drive and other computer related operation equipment. Digital cameras, scanners in addition to computer photographs, graphic interchange formats and or photographs, undeveloped photographic film slides or other visual depictions of such graphic interchange format equipment and the data stored within these materials which has been used or may be used to store evidence of a crime research ways to conceal a crime or destroy a crime scene.",
+    "tier": "1A"
+  },
+  {
+    "id": "sz-5",
+    "section": "Seizure",
+    "num": 5,
+    "text": "Records, documents, writings and correspondence containing information about the crime crime scene or any individual involved in the crime.",
+    "tier": "1A"
+  },
+  {
+    "id": "sz-6",
+    "section": "Seizure",
+    "num": 6,
+    "text": "Any and all tablets, phones, iPads devices, and any all other electronic devices which may contain digital data.",
+    "tier": "1A"
+  },
+  {
+    "id": "sz-7",
+    "section": "Seizure",
+    "num": 7,
+    "text": "Any and all computer data including but not limited to photographs, videos, documents, emails, and sound files which may contain evidence of the violations of the criminal statutes listed at the beginning of this affidavit. I affirm under penalty of perjury, as specified in LC 3544 121 that the foregoing representations are true, dated the 17th day of March 2017. /s/ Nicole Robertson FBI",
+    "tier": "1A"
+  },
+  {
+    "id": "auth",
+    "section": "Authorization",
+    "text": "You are authorized and ordered in the name of the state of Indiana, with the necessary and proper assistance, to enter into Ron Logan's entire property located at [5858 W 300 N], Delphi, Carroll County, Indiana, described as a white two story single family dwelling, including his detached garage, outbuildings and a white Ford. F 250, VIN number [1FTNX21L54EB25946], for evidence related to the murders of LG and AW and diligently searched for the following items:",
+    "tier": "1A",
+    "annotation": {
+      "title": "Explicitly Authorized 'Animal Hair Samples' \u2014 Return Still Unreleased",
+      "detail": "Judge Fouts (the same judge overseeing Logan's FD-107, FD-16, and F6-24 dockets) authorized seizing animal hairs, blood, fibers, guns, knives, electronics, and the white F-250. Neither the warrant return nor any ISP/FBI lab sheets have ever been made public.",
+      "tone": "amber"
+    }
+  },
+  {
+    "id": "auth-1",
+    "section": "Authorization",
+    "num": 1,
+    "text": "Any and all evidence pertaining to a murder including clothing, forensic evidence, blood seen and unseen hair, bodily fluids seen and unseen fibers, weapons including guns and cutting instruments electronic devices used produced the cellular signals detected by law enforcement in the area of a crime scene, animal hair samples.",
+    "tier": "1A"
+  },
+  {
+    "id": "auth-2",
+    "section": "Authorization",
+    "num": 2,
+    "text": "Computers and computer equipment, digital storage devices, tapes, cassettes, cartridges, streaming tape, commercial software and hardware, computer disks, flash drives, disk drives, monitors computer printers, modems tape drives, this application programs data discs system disk operating systems, magnetic media floppy disks, computer software, hardware and software operating manuals, tape systems and hard drive and other computer related operation equipment.",
+    "tier": "1A"
+  },
+  {
+    "id": "auth",
+    "section": "Authorization",
+    "text": "Digital cameras, scanners in addition to computer photographs, graphic interchange formats and or photographs, undeveloped photographic film slides or other visual depictions of such graphic interchange format equipment and the data stored within these materials, which has been used or may be used to store evidence of the crime research ways to conceal a crime or destroy a crime scene.",
+    "tier": "1A",
+    "annotation": {
+      "title": "Explicitly Authorized 'Animal Hair Samples' \u2014 Return Still Unreleased",
+      "detail": "Judge Fouts (the same judge overseeing Logan's FD-107, FD-16, and F6-24 dockets) authorized seizing animal hairs, blood, fibers, guns, knives, electronics, and the white F-250. Neither the warrant return nor any ISP/FBI lab sheets have ever been made public.",
+      "tone": "amber"
+    }
+  },
+  {
+    "id": "auth-3",
+    "section": "Authorization",
+    "num": 3,
+    "text": "Records, documents, writings and correspondence containing information about the crime, crime scene or the individual involved in the crime.",
+    "tier": "1A"
+  },
+  {
+    "id": "auth-4",
+    "section": "Authorization",
+    "num": 4,
+    "text": "Any and all tablets, phones, iPad devices and any all other electronic devices which may contain digital data.",
+    "tier": "1A"
+  },
+  {
+    "id": "ord-43",
+    "section": "Order",
+    "text": "You are ordered to seize such property or any part thereof found on such a search.",
+    "tier": "1A"
+  },
+  {
+    "id": "ord-44",
+    "section": "Order",
+    "text": "Dated this 17th day of March 2017.",
+    "tier": "1A"
+  },
+  {
+    "id": "ord-45",
+    "section": "Order",
+    "text": "/s/ Curtis G Fouts",
+    "tier": "1A"
+  },
+  {
+    "id": "ord-46",
+    "section": "Order",
+    "text": "Judge",
+    "tier": "1A"
+  }
+]

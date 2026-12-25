@@ -1,0 +1,390 @@
+[
+  {
+    "idx": 0,
+    "ts": "00:00:57",
+    "sec": 57,
+    "speaker": "Officer",
+    "text": "Let me get a statement from you. ... Okay, so what's your address? 5858 West... 300 North, Delphi. And today's date is..."
+  },
+  {
+    "idx": 1,
+    "ts": "00:01:26",
+    "sec": 86,
+    "speaker": "Ron Logan",
+    "text": "Valentine's Day, 2014 [ASR/slip]. What a Valentine's Day for the family and those kids."
+  },
+  {
+    "idx": 2,
+    "ts": "00:01:34",
+    "sec": 94,
+    "speaker": "Officer",
+    "text": "Unfortunate for sure. And it is 2:47 p.m. All right. I'm going to read these to you. Mr. Logan, you have the following constitutional rights. You have the right to require that a search warrant be obtained before any search of your property. You have the right to refuse to consent to a warrantless search...",
+    "flag": {
+      "type": "waiver",
+      "label": "Missed Active 4th Amendment Waiver",
+      "detail": "Docket 08D01-1402-FD-000016 (10/08/2014) shows Logan was on active supervised probation under a court-ordered 'waiver of 4th amendment rights against search and seizure,' yet the officer read him full refusal rights."
+    }
+  },
+  {
+    "idx": 3,
+    "ts": "00:02:24",
+    "sec": 144,
+    "speaker": "Officer",
+    "text": "What kind of house do you have? One story, two story? What color is it? Do you have any outbuildings? How many acres?"
+  },
+  {
+    "idx": 4,
+    "ts": "00:02:31",
+    "sec": 151,
+    "speaker": "Ron Logan",
+    "text": "Two story. White. Yeah, barn, chicken house. There's 40 [acres], 5858 West 300 North, Delphi."
+  },
+  {
+    "idx": 5,
+    "ts": "00:03:16",
+    "sec": 196,
+    "speaker": "Officer",
+    "text": "If you agree to that, you can sign here. All this is doing is because of where these two victims were located."
+  },
+  {
+    "idx": 6,
+    "ts": "00:03:21",
+    "sec": 201,
+    "speaker": "Ron Logan",
+    "text": "They're not located in the house. ... I don't want people running through my house. ... I don't mind them looking on my property, but I ain't happy about all these people running through my house.",
+    "flag": {
+      "type": "barn",
+      "label": "Immediate House & Outbuilding Refusal",
+      "detail": "Logan objects four times in 90 seconds to police entering his house or outbuildings. Homicide investigators did not search the main house for 21 days or the outbuildings for 32 days."
+    }
+  },
+  {
+    "idx": 7,
+    "ts": "00:03:48",
+    "sec": 228,
+    "speaker": "Officer",
+    "text": "Well, nobody's been through your house and they have no reason to go through your house unless evidence leads them to that... There's no evidence going to lead them to that. You don't need to worry about them going through your house."
+  },
+  {
+    "idx": 8,
+    "ts": "00:04:12",
+    "sec": 252,
+    "speaker": "Ron Logan",
+    "text": "I'm finding this out secondhand. What's going on down here? ... I just don't want people going through my house. ... There's no evidence to lead them there, but I don't know that you might not. You might think there is. I know how it works. I watched too many TV shows.",
+    "flag": {
+      "type": "lead",
+      "label": "Verbatim Source of FBI PCA Para. 11",
+      "detail": "This exchange is what SA Nikkole Robertson paraphrased in FBI Affidavit para. 11 ('said, \"I don't know\"'). In full context it is milder than para. 11 implies, while the direct timeline contradictions appear later in this interview."
+    }
+  },
+  {
+    "idx": 9,
+    "ts": "00:04:51",
+    "sec": 291,
+    "speaker": "Officer",
+    "text": "This is just saying we have basically rights to your property to look for where those girls are at. So I'm going to call one of my co-workers down there and let him know you signed the consent to search on your property."
+  },
+  {
+    "idx": 10,
+    "ts": "00:05:05",
+    "sec": 305,
+    "speaker": "Ron Logan",
+    "text": "Yeah. Well, they called me on the phone this morning. Carroll County did, and I gave verbal permission to go back in on the phone, so. ... Oh, god, no. 9:30, 10:00?",
+    "flag": {
+      "type": "timeline",
+      "label": "Morning Call Preceded Sheriff Contact",
+      "detail": "Logan called cousin Dave Nulf at about 9:20 a.m. to ask for a 2:00\u20135:30 p.m. alibi (FBI Affidavit, para. 10), 10 to 40 minutes before Carroll County deputies called him at 9:30\u201310:00 a.m."
+    }
+  },
+  {
+    "idx": 11,
+    "ts": "00:05:22",
+    "sec": 322,
+    "speaker": "Officer",
+    "text": "[On phone to scene officer] Okay. Mr. Logan has signed the consent to search. He's concerned about his house and the chicken barn and whatnot. ... No, he's not wanting you to search it. Matter of fact, he's wanting you not to search it.",
+    "flag": {
+      "type": "barn",
+      "label": "Concern Over the Chicken Barn",
+      "detail": "Probation firearms or a receipt inside the main house do not account for his specific concern about officers searching the chicken barn."
+    }
+  },
+  {
+    "idx": 12,
+    "ts": "00:05:42",
+    "sec": 342,
+    "speaker": "Scene Officer / Phone",
+    "text": "Okay, at this point in time, we don't have anything up there at this point in time. Not worried about that. We're just worried about down here."
+  },
+  {
+    "idx": 13,
+    "ts": "00:06:40",
+    "sec": 400,
+    "speaker": "Ron Logan",
+    "text": "They can take the evidence. If there's any evidence, it wouldn't be my property anyway. ... Because that cemetery brings in \u2014 a few years ago, we caught them making meth in the damn thing."
+  },
+  {
+    "idx": 14,
+    "ts": "00:07:35",
+    "sec": 455,
+    "speaker": "Ron Logan",
+    "text": "Ronald Eugene Logan. DOB 10/14/1939. 5858 West 300 North, Delphi 46923. Cell phone: [765-490-xxxx \u2014 redacted for privacy on public site; full number in raw video]. Live alone \u2014 got a doggy and my horses and goats. No Facebook, Instagram, Snapchat, no email. Lived here since 1964, 53 years, about 40 acres, about a half mile of creek shoreline."
+  },
+  {
+    "idx": 15,
+    "ts": "00:09:52",
+    "sec": 592,
+    "speaker": "Officer",
+    "text": "Okay. Well, you had two passengers with you in your car. So I didn't know if they live with you. ... Do you have a driver's license?"
+  },
+  {
+    "idx": 16,
+    "ts": "00:09:55",
+    "sec": 595,
+    "speaker": "Ron Logan",
+    "text": "That's my cousin and \u2014 no, they're just hauling me around today. We went to town, got groceries and doing that crap. [Driver's license?] No.",
+    "flag": {
+      "type": "lead",
+      "label": "Alibi Witness Sitting Outside in Car",
+      "detail": "The cousin sitting in Nulf's car at 2:47 p.m. is Dave Nulf, whom Logan had called five and a half hours earlier at 9:20 a.m. asking him to vouch for 2:00\u20135:30 p.m. on Feb. 13."
+    }
+  },
+  {
+    "idx": 17,
+    "ts": "00:10:12",
+    "sec": 612,
+    "speaker": "Officer",
+    "text": "Last night, did you hear anything, see anything odd on your property? How about this morning?"
+  },
+  {
+    "idx": 18,
+    "ts": "00:10:17",
+    "sec": 617,
+    "speaker": "Ron Logan",
+    "text": "No. Absolutely not. ... No. Last night when Pat Brown stopped and asked me if he could go back there, it's the first I knew about it. ... [What time?] Oh, god. 8:00, 9:00 p.m., maybe.",
+    "flag": {
+      "type": "voice",
+      "label": "First Denial ('Absolutely Not')",
+      "detail": "Answers 'Absolutely not,' then reverses 12 minutes later at 00:22:09, saying he thought he heard a girl's voice in his woods that made his dog bark. Also places Pat Brown's visit at 8:00\u20139:00 p.m. (later changed to 9:30, then 10:30 p.m. 'for sure')."
+    }
+  },
+  {
+    "idx": 19,
+    "ts": "00:10:59",
+    "sec": 659,
+    "speaker": "Ron Logan",
+    "text": "I was messing with my aquarium. I had bought some tropical fish and I was getting them acclimated to put in the water. So I spent the whole afternoon messing with the fish. I wasn't outside very much. Which is not normal for me. [Monday the 13th, yesterday afternoon?] Yeah. Yeah.",
+    "flag": {
+      "type": "lie",
+      "label": "Contradicted by 5:21 p.m. Receipt",
+      "detail": "His Lafayette Aquarium World checkout receipt is stamped 5:21 p.m. (22 miles / ~30 min away; FBI Affidavit para. 12), so he could not have spent 'the whole afternoon' acclimating fish he had not yet bought. He reverses this account 10 minutes later at 00:21:17."
+    }
+  },
+  {
+    "idx": 20,
+    "ts": "00:12:13",
+    "sec": 733,
+    "speaker": "Officer",
+    "text": "So you didn't hear anything or see anything odd last night or this morning? Did your animals or anything go crazy last night or this morning?"
+  },
+  {
+    "idx": 21,
+    "ts": "00:12:16",
+    "sec": 736,
+    "speaker": "Ron Logan",
+    "text": "Absolutely not. ... No, they're crazy all the time. No, uh-uh. There's so much traffic on this road..."
+  },
+  {
+    "idx": 22,
+    "ts": "00:12:53",
+    "sec": 773,
+    "speaker": "Ron Logan",
+    "text": "Nobody has trespassed on me knowingly ever. They're not allowed. They're not even allowed to hunt deer. One person has permission to hunt back there. That's Ross Larimore. ... He's got a tree stand back there, I think, and everybody else is refused entrance to the place. He's in the state of Washington right now, so he's not even here.",
+    "flag": {
+      "type": "lead",
+      "label": "Omits Horse/Farm Helpers & Contradicts Feb. 15\u201316 TV",
+      "detail": "Omits farm helpers who visited the property (such as Garett Kirts, who later described riding four-wheelers on Logan's trails) and contrasts with Logan's Feb. 15\u201316 TV interviews saying his son and friends played in those woods. Ross Larimore is a private citizen and not a suspect."
+    }
+  },
+  {
+    "idx": 23,
+    "ts": "00:13:40",
+    "sec": 820,
+    "speaker": "Officer",
+    "text": "What time did you leave your house this morning? ... And you're just now getting back? ... When you left at 12:30 p.m. today, there weren't any officers at the cemetery yet?"
+  },
+  {
+    "idx": 24,
+    "ts": "00:13:50",
+    "sec": 830,
+    "speaker": "Ron Logan",
+    "text": "About probably 12:30 in the afternoon. That's when I left. ... We just got back yet, actually. ... There were people starting to gather, yeah. At that point in time, I don't know if they discovered the girls yet at that time or not. I did see some people coming out up over the hill behind the cemetery there.",
+    "flag": {
+      "type": "timeline",
+      "label": "Left Property 13 Minutes After Discovery",
+      "detail": "The bodies were found at 12:17 p.m. At 12:30 p.m., after seeing people come over the hill behind the cemetery, Logan left with Dave Nulf and Nancy for two hours and 17 minutes."
+    }
+  },
+  {
+    "idx": 25,
+    "ts": "00:15:03",
+    "sec": 903,
+    "speaker": "Officer",
+    "text": "You never heard any screaming down there, wailing, or... Do you have cameras outside at all? Trail cameras?"
+  },
+  {
+    "idx": 26,
+    "ts": "00:15:06",
+    "sec": 906,
+    "speaker": "Ron Logan",
+    "text": "You couldn't. I can't even hear people outside the house. It's so insulated. You wouldn't hear anybody down that bottom. ... No [cameras]. I don't [have trail cameras]. ... [Ross] has probably had them down there in the past, but I'm sure they're not there now. Season's over. ... Any trail cameras would not be down there where Pat said the girls were found."
+  },
+  {
+    "idx": 27,
+    "ts": "00:18:23",
+    "sec": 1103,
+    "speaker": "Ron Logan",
+    "text": "Mostly people that come onto my property come from the other side of the creek. ... Everybody wades the creek. Most of the time there's no water. But there's a lot of water in it now. So that kind of rules that out. I don't know how they could do that. ... There's shallow places it would be pretty swift and probably a couple feet deep. I don't think they could.",
+    "flag": {
+      "type": "creek",
+      "label": "Unprompted Deer Creek Deflection",
+      "detail": "Describes the current water depth and speed of Deer Creek ('couple feet deep, pretty swift') despite saying he stayed inside Monday and left at 12:30 p.m. Tuesday, and discourages the theory that the girls crossed the creek."
+    }
+  },
+  {
+    "idx": 28,
+    "ts": "00:19:19",
+    "sec": 1159,
+    "speaker": "Officer",
+    "text": "Who would you say is with you? In your car? ... What's Dave's last name? ... Whose car is that? Is that your car? ... So all your vehicles are at home?"
+  },
+  {
+    "idx": 29,
+    "ts": "00:19:23",
+    "sec": 1163,
+    "speaker": "Ron Logan",
+    "text": "That's my cousin, Dave and his girlfriend, Nancy. They live down some trailer courts there in Delphi. ... Nulf, N-U-L-F. ... [Is that your car?] His. ... [So all your vehicles are at home?] Yeah.",
+    "flag": {
+      "type": "lead",
+      "label": "Cousin Dave Nulf Identified on Scene",
+      "detail": "Identifies the redacted affidavit cousin as Dave Nulf, sitting outside in Nulf's Chevy Impala five hours after Logan phoned him at 9:20 a.m. to ask for a 2:00\u20135:30 p.m. alibi."
+    }
+  },
+  {
+    "idx": 30,
+    "ts": "00:20:17",
+    "sec": 1217,
+    "speaker": "Officer",
+    "text": "I'm good with you going to your house as long as you stay in the house or barn or the chicken coop and not go down the woods down the creek to the crime scene."
+  },
+  {
+    "idx": 31,
+    "ts": "00:21:14",
+    "sec": 1274,
+    "speaker": "Officer",
+    "text": "Is there anything else that you can think of that I need to know?"
+  },
+  {
+    "idx": 32,
+    "ts": "00:21:16",
+    "sec": 1276,
+    "speaker": "Ron Logan",
+    "text": "No, I'm not going to be much help because I wasn't home yesterday either. I went and got those tropical fish. ... Yes, I slept in my house last night. ... Now, on the other side of the creek, I can hear those people over there, they have parties on the other side of the creek. I can hear their voices...",
+    "flag": {
+      "type": "lie",
+      "label": "Reversed Within 10 Minutes",
+      "detail": "Contradicts his 00:11:06 account ('spent the whole afternoon messing with the fish'), matching the 2:00\u20135:30 p.m. absence he asked Dave Nulf to provide at 9:20 a.m., while still omitting his 11:53 a.m. dump trip and 2:09 p.m. call."
+    }
+  },
+  {
+    "idx": 33,
+    "ts": "00:22:09",
+    "sec": 1329,
+    "speaker": "Ron Logan",
+    "text": "Oh my god. When I took the dog out last night for her to go piss... I thought I heard a girl's voice down there. ... And the dog \u2014 caused the dog to bark. ... After 9:00, 10:00 maybe. I don't know. ... Oh my god.",
+    "flag": {
+      "type": "voice",
+      "label": "Reversed Earlier Denial on Hearing Voices",
+      "detail": "Overlaps Logan's 7:56 p.m. and 10:16 p.m. FBI cell pings outside his house near the bodies (FBI Affidavit, paras. 23\u201324). Separately, Derrick German testified that searchers called out near the cemetery between 10 p.m. and midnight (Vol. 10, p. 100)."
+    }
+  },
+  {
+    "idx": 34,
+    "ts": "00:24:39",
+    "sec": 1479,
+    "speaker": "Ron Logan",
+    "text": "I may have heard girls' voices back there that sounded like they were in my \u2014 it appeared to be like they might have been in my woods. ... It sounded like a girl talking. Rather loudly. ... No, it didn't sound distressful, no. It didn't alarm me, no. ... It sounded more like it came from across on the other side of the creek. ... My dog barked at the voices."
+  },
+  {
+    "idx": 35,
+    "ts": "00:26:47",
+    "sec": 1607,
+    "speaker": "Ron Logan",
+    "text": "Yeah, I didn't stop messing with my fish until probably 8:00 or so... [Bedtime?] Midnight... closer to 11:30, midnight, maybe 12:30. ... It could have been someone in the cemetery... I've walked all around it. Used to walk it two or three times every day. It's about 1 mile around it."
+  },
+  {
+    "idx": 36,
+    "ts": "00:28:46",
+    "sec": 1726,
+    "speaker": "Ron Logan",
+    "text": "It would have been after 8:30 for sure. That's when I put the last tropical fish in the aquarium. ... 8:30 it would have been after 8:30 when I heard something going on, yeah. I'm sure of that. And I did go to the barn.",
+    "flag": {
+      "type": "barn",
+      "label": "Unprompted 'And I Did Go to the Barn'",
+      "detail": "When asked immediately what time he went to the barn, Logan shifts back to the dog and never gives a time, echoing his 00:05:25 objection to police searching his outbuildings and chicken barn."
+    }
+  },
+  {
+    "idx": 37,
+    "ts": "00:29:07",
+    "sec": 1747,
+    "speaker": "Officer",
+    "text": "What time did you go to the barn? Was that after you let your dog out for the last time?"
+  },
+  {
+    "idx": 38,
+    "ts": "00:29:10",
+    "sec": 1750,
+    "speaker": "Ron Logan",
+    "text": "No, the dog was the last thing. That would have been her. ... Just watched TV. ... Yeah, it was probably ID [Investigation Discovery]. That's what they do what we're doing now, only on film. The real thing."
+  },
+  {
+    "idx": 39,
+    "ts": "00:31:20",
+    "sec": 1880,
+    "speaker": "Ron Logan",
+    "text": "It was a girl's voice. I do know that. ... It was after dark when I took the dog out. ... And Pat stopped about 9:30. Last night, yeah, that's when Pat Brown stopped asking to go checking for the girls."
+  },
+  {
+    "idx": 40,
+    "ts": "00:32:02",
+    "sec": 1922,
+    "speaker": "Officer",
+    "text": "You said earlier I thought that he had stopped [8:00\u20139:00]..."
+  },
+  {
+    "idx": 41,
+    "ts": "00:32:05",
+    "sec": 1925,
+    "speaker": "Ron Logan",
+    "text": "Wait, you're right. No, it wasn't 9:30. No, he was doing \u2014 it was doing the fish. No, it was 10. ... It was 10:30. ... It was 10:30. For sure it was.",
+    "flag": {
+      "type": "timeline",
+      "label": "Pat Brown's Visit Shifts Three Times to 10:30 p.m.",
+      "detail": "Changes from '8:00, 9:00 p.m.' (00:10:53) to '9:30' (00:31:50), '10,' and '10:30, for sure' (00:32:27), 14 minutes after Logan's 10:16 p.m. cell ping and two minutes before L.G.'s knowledgeC aux-jack event ended at 10:32:26 p.m."
+    }
+  },
+  {
+    "idx": 42,
+    "ts": "00:33:04",
+    "sec": 1984,
+    "speaker": "Ron Logan",
+    "text": "It kind of upset me to think that I did hear a girl's voice, I thought, last night. All I know is it made my dog bark. ... If you're done with me, we're done."
+  },
+  {
+    "idx": 43,
+    "ts": "00:34:00",
+    "sec": 2040,
+    "speaker": "Officer",
+    "text": "Ronald Eugene Logan on 2/14/17 at approximately 3:20 p.m."
+  }
+]

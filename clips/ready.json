@@ -1,0 +1,274 @@
+{
+  "rl-feb14-house-refusal": {
+    "clipId": "rl-feb14-house-refusal",
+    "mp4": "./clips/rl-feb14-house-refusal.mp4",
+    "poster": "./clips/rl-feb14-house-refusal.jpg",
+    "durationSec": 46.0,
+    "hasPoster": true,
+    "sizeBytes": 2449162
+  },
+  "rl-feb14-para11-evidence": {
+    "clipId": "rl-feb14-para11-evidence",
+    "mp4": "./clips/rl-feb14-para11-evidence.mp4",
+    "poster": "./clips/rl-feb14-para11-evidence.jpg",
+    "durationSec": 23.0,
+    "hasPoster": true,
+    "sizeBytes": 1138307
+  },
+  "rl-feb14-ccso-call-chicken-barn": {
+    "clipId": "rl-feb14-ccso-call-chicken-barn",
+    "mp4": "./clips/rl-feb14-ccso-call-chicken-barn.mp4",
+    "poster": "./clips/rl-feb14-ccso-call-chicken-barn.jpg",
+    "durationSec": 50.0,
+    "hasPoster": true,
+    "sizeBytes": 2554391
+  },
+  "rl-feb14-whole-afternoon-fish": {
+    "clipId": "rl-feb14-whole-afternoon-fish",
+    "mp4": "./clips/rl-feb14-whole-afternoon-fish.mp4",
+    "poster": "./clips/rl-feb14-whole-afternoon-fish.jpg",
+    "durationSec": 23.0,
+    "hasPoster": true,
+    "sizeBytes": 1152069
+  },
+  "rl-feb14-left-1230": {
+    "clipId": "rl-feb14-left-1230",
+    "mp4": "./clips/rl-feb14-left-1230.mp4",
+    "poster": "./clips/rl-feb14-left-1230.jpg",
+    "durationSec": 68.0,
+    "hasPoster": true,
+    "sizeBytes": 2407098
+  },
+  "rl-feb14-creek-water-deflection": {
+    "clipId": "rl-feb14-creek-water-deflection",
+    "mp4": "./clips/rl-feb14-creek-water-deflection.mp4",
+    "poster": "./clips/rl-feb14-creek-water-deflection.jpg",
+    "durationSec": 39.0,
+    "hasPoster": true,
+    "sizeBytes": 2452008
+  },
+  "rl-feb14-nulf-and-car": {
+    "clipId": "rl-feb14-nulf-and-car",
+    "mp4": "./clips/rl-feb14-nulf-and-car.mp4",
+    "poster": "./clips/rl-feb14-nulf-and-car.jpg",
+    "durationSec": 51.0,
+    "hasPoster": true,
+    "sizeBytes": 2931894
+  },
+  "rl-feb14-wasnt-home-flip": {
+    "clipId": "rl-feb14-wasnt-home-flip",
+    "mp4": "./clips/rl-feb14-wasnt-home-flip.mp4",
+    "poster": "./clips/rl-feb14-wasnt-home-flip.jpg",
+    "durationSec": 17.0,
+    "hasPoster": true,
+    "sizeBytes": 701272
+  },
+  "rl-feb14-girls-voice-barn": {
+    "clipId": "rl-feb14-girls-voice-barn",
+    "mp4": "./clips/rl-feb14-girls-voice-barn.mp4",
+    "poster": "./clips/rl-feb14-girls-voice-barn.jpg",
+    "durationSec": 62.0,
+    "hasPoster": true,
+    "sizeBytes": 2169229
+  },
+  "rl-feb14-went-to-barn": {
+    "clipId": "rl-feb14-went-to-barn",
+    "mp4": "./clips/rl-feb14-went-to-barn.mp4",
+    "poster": "./clips/rl-feb14-went-to-barn.jpg",
+    "durationSec": 32.0,
+    "hasPoster": true,
+    "sizeBytes": 1293468
+  },
+  "rl-feb14-pat-brown-1030": {
+    "clipId": "rl-feb14-pat-brown-1030",
+    "mp4": "./clips/rl-feb14-pat-brown-1030.mp4",
+    "poster": "./clips/rl-feb14-pat-brown-1030.jpg",
+    "durationSec": 45.0,
+    "hasPoster": true,
+    "sizeBytes": 2362911
+  },
+  "rl-wthr-feb15-walk-there": {
+    "clipId": "rl-wthr-feb15-walk-there",
+    "mp4": "./clips/rl-wthr-feb15-walk-there.mp4",
+    "poster": "./clips/rl-wthr-feb15-walk-there.jpg",
+    "durationSec": 15.0,
+    "hasPoster": true,
+    "sizeBytes": 956360
+  },
+  "rl-cbs4-feb17-ravine-walk": {
+    "clipId": "rl-cbs4-feb17-ravine-walk",
+    "mp4": "./clips/rl-cbs4-feb17-ravine-walk.mp4",
+    "poster": "./clips/rl-cbs4-feb17-ravine-walk.jpg",
+    "durationSec": 51.0,
+    "hasPoster": true,
+    "sizeBytes": 10985541
+  },
+  "rl-cbs4-feb17-how-get-here": {
+    "clipId": "rl-cbs4-feb17-how-get-here",
+    "mp4": "./clips/rl-cbs4-feb17-how-get-here.mp4",
+    "poster": "./clips/rl-cbs4-feb17-how-get-here.jpg",
+    "durationSec": 39.0,
+    "hasPoster": true,
+    "sizeBytes": 10316187
+  },
+  "rl-inside-edition-630-alibi": {
+    "clipId": "rl-inside-edition-630-alibi",
+    "mp4": "./clips/rl-inside-edition-630-alibi.mp4",
+    "poster": "./clips/rl-inside-edition-630-alibi.jpg",
+    "durationSec": 41.0,
+    "hasPoster": true,
+    "sizeBytes": 4145242
+  },
+  "rl-achey-two-alibis": {
+    "clipId": "rl-achey-two-alibis",
+    "mp4": "./clips/rl-achey-two-alibis.mp4",
+    "poster": "./clips/rl-achey-two-alibis.jpg",
+    "durationSec": 29.0,
+    "hasPoster": true,
+    "sizeBytes": 3293872
+  },
+  "rl-postprison-got-themselves-killed": {
+    "clipId": "rl-postprison-got-themselves-killed",
+    "mp4": "./clips/rl-postprison-got-themselves-killed.mp4",
+    "poster": "./clips/rl-postprison-got-themselves-killed.jpg",
+    "durationSec": 49.0,
+    "hasPoster": true,
+    "sizeBytes": 1266464
+  },
+  "rl-2019-pat-brown-80ft": {
+    "clipId": "rl-2019-pat-brown-80ft",
+    "mp4": "./clips/rl-2019-pat-brown-80ft.mp4",
+    "poster": "./clips/rl-2019-pat-brown-80ft.jpg",
+    "durationSec": 43.0,
+    "hasPoster": true,
+    "sizeBytes": 905334
+  },
+  "rl-raid-cbs-car-towed": {
+    "clipId": "rl-raid-cbs-car-towed",
+    "mp4": "./clips/rl-raid-cbs-car-towed.mp4",
+    "poster": "./clips/rl-raid-cbs-car-towed.jpg",
+    "durationSec": 46.0,
+    "hasPoster": true,
+    "sizeBytes": 7891016
+  },
+  "rl-raid-wrtv-6hours": {
+    "clipId": "rl-raid-wrtv-6hours",
+    "mp4": "./clips/rl-raid-wrtv-6hours.mp4",
+    "poster": "./clips/rl-raid-wrtv-6hours.jpg",
+    "durationSec": 46.0,
+    "hasPoster": true,
+    "sizeBytes": 6389339
+  },
+  "rl-court-apr3-plea": {
+    "clipId": "rl-court-apr3-plea",
+    "mp4": "./clips/rl-court-apr3-plea.mp4",
+    "poster": "./clips/rl-court-apr3-plea.jpg",
+    "durationSec": 30.9,
+    "hasPoster": true,
+    "sizeBytes": 1677115
+  },
+  "cd-banfield-march3-obstruction": {
+    "clipId": "cd-banfield-march3-obstruction",
+    "mp4": "./clips/cd-banfield-march3-obstruction.mp4",
+    "poster": "./clips/cd-banfield-march3-obstruction.jpg",
+    "durationSec": 93.0,
+    "hasPoster": true,
+    "sizeBytes": 8979826
+  },
+  "cd-banfield-13yo-horse": {
+    "clipId": "cd-banfield-13yo-horse",
+    "mp4": "./clips/cd-banfield-13yo-horse.mp4",
+    "poster": "./clips/cd-banfield-13yo-horse.jpg",
+    "durationSec": 45.0,
+    "hasPoster": true,
+    "sizeBytes": 4404646
+  },
+  "gk-opensecrets-rons-woods-4wheeler": {
+    "clipId": "gk-opensecrets-rons-woods-4wheeler",
+    "mp4": "./clips/gk-opensecrets-rons-woods-4wheeler.mp4",
+    "poster": "./clips/gk-opensecrets-rons-woods-4wheeler.jpg",
+    "durationSec": 52.0,
+    "hasPoster": true,
+    "sizeBytes": 4502931
+  },
+  "gk-opensecrets-known-ron-whole-life": {
+    "clipId": "gk-opensecrets-known-ron-whole-life",
+    "mp4": "./clips/gk-opensecrets-known-ron-whole-life.mp4",
+    "poster": "./clips/gk-opensecrets-known-ron-whole-life.jpg",
+    "durationSec": 47.0,
+    "hasPoster": true,
+    "sizeBytes": 4995108
+  },
+  "gk-opensecrets-alibi-dad-lawyer": {
+    "clipId": "gk-opensecrets-alibi-dad-lawyer",
+    "mp4": "./clips/gk-opensecrets-alibi-dad-lawyer.mp4",
+    "poster": "./clips/gk-opensecrets-alibi-dad-lawyer.jpg",
+    "durationSec": 30.0,
+    "hasPoster": true,
+    "sizeBytes": 5439913
+  },
+  "ives-3-4-signatures": {
+    "clipId": "ives-3-4-signatures",
+    "mp4": "./clips/ives-3-4-signatures.mp4",
+    "poster": "./clips/ives-3-4-signatures.jpg",
+    "durationSec": 47.0,
+    "hasPoster": true,
+    "sizeBytes": 5146071
+  },
+  "carter-apr2019-new-direction": {
+    "clipId": "carter-apr2019-new-direction",
+    "mp4": "./clips/carter-apr2019-new-direction.mp4",
+    "poster": "./clips/carter-apr2019-new-direction.jpg",
+    "durationSec": 47.0,
+    "hasPoster": true,
+    "sizeBytes": 1864773
+  },
+  "rl-wthr-mar17-cleared-vs-riley": {
+    "clipId": "rl-wthr-mar17-cleared-vs-riley",
+    "mp4": "./clips/rl-wthr-mar17-cleared-vs-riley.mp4",
+    "poster": "./clips/rl-wthr-mar17-cleared-vs-riley.jpg",
+    "durationSec": 28.0,
+    "hasPoster": true,
+    "sizeBytes": 1607127
+  },
+  "rl-wlfi-feb16-matted-ground": {
+    "clipId": "rl-wlfi-feb16-matted-ground",
+    "mp4": "./clips/rl-wlfi-feb16-matted-ground.mp4",
+    "poster": "./clips/rl-wlfi-feb16-matted-ground.jpg",
+    "durationSec": 23.0,
+    "hasPoster": true,
+    "sizeBytes": 5628064
+  },
+  "rl-inside-edition-f250-tow": {
+    "clipId": "rl-inside-edition-f250-tow",
+    "mp4": "./clips/rl-inside-edition-f250-tow.mp4",
+    "poster": "./clips/rl-inside-edition-f250-tow.jpg",
+    "durationSec": 46.0,
+    "hasPoster": true,
+    "sizeBytes": 10551922
+  },
+  "cd-banfield-violent-gun": {
+    "clipId": "cd-banfield-violent-gun",
+    "mp4": "./clips/cd-banfield-violent-gun.mp4",
+    "poster": "./clips/cd-banfield-violent-gun.jpg",
+    "durationSec": 52.0,
+    "hasPoster": true,
+    "sizeBytes": 4593037
+  },
+  "ives-fox59-signatures": {
+    "clipId": "ives-fox59-signatures",
+    "mp4": "./clips/ives-fox59-signatures.mp4",
+    "poster": "./clips/ives-fox59-signatures.jpg",
+    "durationSec": 58.0,
+    "hasPoster": true,
+    "sizeBytes": 12360192
+  },
+  "fox59-may2022-warrant-leak": {
+    "clipId": "fox59-may2022-warrant-leak",
+    "mp4": "./clips/fox59-may2022-warrant-leak.mp4",
+    "poster": "./clips/fox59-may2022-warrant-leak.jpg",
+    "durationSec": 65.0,
+    "hasPoster": true,
+    "sizeBytes": 9808857
+  }
+}
